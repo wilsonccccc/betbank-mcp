@@ -1,5 +1,7 @@
 # BetBank MCP connector
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-jameselle-betbank-mcp-11109a12/badge.svg)](https://www.tensorblock.co/mcp/servers/github-jameselle-betbank-mcp-11109a12)
+
 Ask Claude about Australian sports betting markets and get answers from your own [BetBank](https://betbank.ai/) account: bookmaker odds compared, +EV picks, price moves, promotions, stats, and your own bets and results.
 
 This is a **hosted** MCP server. There is nothing to install: you add one URL to your MCP client and sign in with your BetBank account.
